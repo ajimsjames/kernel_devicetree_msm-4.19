@@ -463,7 +463,8 @@ dtbo-$(CONFIG_ARCH_SDM429) += sdm429-mtp-overlay.dtbo \
 
 dtbo-$(CONFIG_ARCH_QM215) +=qm215-qrd-overlay.dtbo \
 	qcm2150-qrd-overlay.dtbo \
-	qm215-qrd-smb1360-overlay.dtbo
+	qm215-qrd-smb1360-overlay.dtbo \
+	qm215-cats22-overlay.dtbo
 
 sdm439-mtp-overlay.dtbo-base := sdm439.dtb \
 	sda439.dtb \
@@ -494,6 +495,7 @@ sdm429-qrd-overlay.dtbo-base := sdm429.dtb \
 qm215-qrd-overlay.dtbo-base := qm215.dtb
 qcm2150-qrd-overlay.dtbo-base := qcm2150.dtb
 qm215-qrd-smb1360-overlay.dtbo-base := qm215.dtb
+qm215-cats22-overlay.dtbo-base := qm215.dtb
 else
 dtb-$(CONFIG_ARCH_MSM8937) += msm8937-pmi8950-qrd-sku1-dvt1.dtb
 
