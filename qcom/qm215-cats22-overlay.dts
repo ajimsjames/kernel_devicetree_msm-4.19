@@ -139,11 +139,11 @@
 			qcom,cool-bat-mv = <0x10e5>;
 			qcom,warm-bat-mv = <0x1068>;
 			qcom,cool-bat-decidegc = <0x96>;
-			qcom,warm-bat-decidegc = <0x1c2>;
+			qcom,warm-bat-decidegc = <0x258>;
 			qcom,ibatmax-warm-ma = <0x3e8>;
 			qcom,ibatmax-cool-ma = <0x190>;
 			qcom,batt-cold-percentage = <0x46>;
-			qcom,batt-hot-percentage = <0x19>;
+			qcom,batt-hot-percentage = <0x0a>;
 			qcom,thermal-mitigation = <0x578 0x44c 0x258 0x1f4 0x00>;
 			qcom,bpd-detection = "bpd_id";
 		};
@@ -157,7 +157,7 @@
 			qcom,battery-data = <&qrd_batterydata>;
 			qcom,batt-aging-comp;
 			qcom,resume-soc = <0x63>;
-			qcom,use-reported-soc;
+			qcom,use-voltage-soc;
 		};
 	};
 
